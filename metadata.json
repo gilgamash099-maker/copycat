@@ -1,0 +1,6 @@
+{
+  "name": "Video to Script",
+  "description": "Analyze any YouTube video into a detailed, structured production script with scene breakdowns, timestamps, visuals, dialogue, and key takeaways.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
